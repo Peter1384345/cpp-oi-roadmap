@@ -13,6 +13,16 @@
 
 **GitHub Pages:** https://peter1384345.github.io/cpp-oi-roadmap/
 
+## 仓库定位（唯一入口）
+
+本仓库是**路线图与课程的唯一实现**：
+
+- 路线图数据：`data/stages.js`（S0–S3 四阶段）、`resources.js`、`calendar.js`、`faq.js` —— 全部是 `window.X = [...]` 普通脚本，改完刷新即生效。
+- 课程平台：`codequest/`（CodeQuest 28 天课程 + 练习中心 + 仪表盘 + 可视化路线图），此前独立仓库 `codequest-cpp` 已归档，**功能改动一律在此目录进行**。
+- 本地预览：`node server.mjs [port]`，默认 `http://localhost:8090`。
+
+**边界**：本仓库不承载题库与判题（在 `csp-s-2026-round2-v5`）、不承载第一轮备考页（在 `csp-s-preparation`）、不承载一年计划与资料库（在 `noi-2027-plan`）。
+
 ## 内容模块
 
 | 模块 | 说明 |
