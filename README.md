@@ -2,7 +2,7 @@
 
 > CSP-J → CSP-S → NOIP 信息学竞赛完整学习路线图与资源整合
 
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
 ## 项目简介
@@ -81,4 +81,4 @@ npx serve .
 
 ## License
 
-[MIT](LICENSE)
+[MIT + No Capture License (MITNC-1.1)](LICENSE)
